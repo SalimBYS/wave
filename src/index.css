@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 212 32% 17%;
+  --card: 203 20% 98%;
+  --card-foreground: 204 48% 57%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 204 48% 57%;
+  --primary: 189 70% 82%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 105 56% 44%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 204 48% 97%;
+  --muted-foreground: 189 70% 82%;
+  --accent: 204 48% 57%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 212 31% 84%;
+  --input: 212 32% 96%;
+  --ring: 189 70% 82%;
+  --radius: 0.625rem;
+}
+
+.dark {
+  --background: 212 32% 9%;
+  --foreground: 0 0% 98%;
+  --card: 212 32% 9%;
+  --card-foreground: 0 0% 98%;
+  --popover: 212 32% 9%;
+  --popover-foreground: 0 0% 98%;
+  --primary: 0 0% 98%;
+  --primary-foreground: 212 32% 14%;
+  --secondary: 212 32% 17%;
+  --secondary-foreground: 0 0% 98%;
+  --muted: 212 32% 17%;
+  --muted-foreground: 212 32% 45%;
+  --accent: 212 32% 17%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 0 62% 30%;
+  --destructive-foreground: 0 85% 97%;
+  --border: 212 32% 17%;
+  --input: 212 32% 17%;
+  --ring: 212 32% 44%;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground;
+}
+
+@keyframes wave {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.wave-animation {
+  animation: wave 3s ease-in-out infinite;
+}
+
+.gradient-teal-blue {
+  background: linear-gradient(135deg, rgba(0, 124, 145, 0.05) 0%, rgba(34, 182, 209, 0.05) 100%);
+}
+
+.gradient-green-teal {
+  background: linear-gradient(135deg, rgba(108, 193, 111, 0.05) 0%, rgba(0, 124, 145, 0.05) 100%);
+}
